@@ -1,4 +1,3 @@
-# Usage
 Use `boilr help` to get the list of available commands.
 
 ## Download Template
