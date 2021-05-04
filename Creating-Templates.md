@@ -1,4 +1,3 @@
-# Creating Templates
 At the top-level of your repository include an optional "project.json"
 file that contains the default values that you'd like to substitute
 
