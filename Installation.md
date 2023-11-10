@@ -6,7 +6,7 @@ and your `PATH` includes `$GOPATH/bin`.
 
 Then use the following command
 ```bash
-go get github.com/BidPal/boilr
+go install github.com/BidPal/boilr@latest
 ```
 
 The binary will be installed into `$GOPATH/bin`.
