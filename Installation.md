@@ -9,4 +9,9 @@ Then use the following command
 go install github.com/BidPal/boilr@latest
 ```
 
+If this fails, you may need to run
+```bash
+GODEBUG=http2client=0 go install github.com/BidPal/boilr@latest
+```
+
 The binary will be installed into `$GOPATH/bin`.
